@@ -1,121 +1,130 @@
-# FS25 Premium Automatic Gates
+# 🇩🇪 Deutsch
 
-**Automatic gates, barriers, doors and fence gates for Farming Simulator 25.**
+## Premium Automatic Gates
 
-Developed by **Lars Maier**
+Tore, Schranken, Gatter und Türen öffnen automatisch, sobald sich ein Fahrzeug, ein Zug oder ein Spieler zu Fuß nähert, und schließen nach einer einstellbaren Offenhaltezeit wieder.
 
-![Version](https://img.shields.io/badge/version-1.2.2.0-green)
-![Game](https://img.shields.io/badge/Farming%20Simulator-25-yellow)
-![Multiplayer](https://img.shields.io/badge/Multiplayer-Supported-brightgreen)
+Zu Beginn ist die Automatik für **alle Objekte ausgeschaltet**. Du legst selbst fest, welche Tore und Türen automatisch öffnen sollen.
+
+**Bedienung:**
+- **Linke Alt + T:** Tor, Schranke oder Tür anschauen und die Automatik für dieses Objekt ein- oder ausschalten.
+- **Linke Alt + O:** Offenhaltezeit durchschalten (5 Sekunden bis 5 Minuten).
+- **Linke Alt + L:** Statusanzeige ein- oder ausblenden.
+
+**Rückmeldung:** Signalton, Benachrichtigung und blinkendes Label über dem Objekt. Objekte mit aktivierter Automatik erhalten zusätzlich eine kleine grüne „Auto“-Markierung.
+
+Alle Einstellungen werden sofort gespeichert und bleiben erhalten, bis du sie änderst.
+
+**Konsolenbefehle:**
+- `taOffenzeit` – Offenhaltezeit in Sekunden festlegen
+- `taRadius` – Auslöseradius für Fahrzeuge festlegen
+- `taRadiusFuss` – Auslöseradius für Spieler zu Fuß festlegen
+- `taListe` – Erkannte Tore und Türen auflisten
+- `taZuruecksetzen` – Automatik für alle Objekte ausschalten
+
+**Einstellungen:** `modSettings/FS25_Premium_automatic_Gates/einstellungen.xml`
+
+Multiplayer und Dedicated Server werden unterstützt.
+
+**Optional:** Zusammen mit der Mod „Hofzugang – Tablet“ (FS25_Hofzugang) kannst du festlegen, für welche Höfe sich die Tore deiner Gebäude öffnen. Die Nutzung ist freiwillig – Premium Automatic Gates funktioniert auch vollständig ohne diese Zusatzmod.
+
+### Changelog
+
+**Version 1.3.0.0**
+- Zusammenarbeit mit der neuen Mod „Hofzugang – Tablet“ (FS25_Hofzugang).
+- Tore an Gebäuden öffnen nur noch für den eigenen Hof und für Höfe mit dem Recht „Türen & Tore“.
+- Ohne die Zusatzmod ändert sich am bisherigen Verhalten nichts.
+
+**Version 1.2.2.0**
+- Tore von platzierbaren Zäunen, beispielsweise aus Metall- und Weidezaun-Packs, werden jetzt erkannt und können ebenfalls automatisiert werden.
+
+**Version 1.2.1.0**
+- Umbenennung in `FS25_Premium_automatic_Gates`.
+- Einstellungen aus der bisherigen Mod `FS25_TorAutomatik` werden übernommen.
+
+**Version 1.2.0.0**
+- Statusanzeige kann mit Linke Alt + L ein- und ausgeblendet werden.
+- Die Einstellung wird gespeichert.
+
+**Version 1.1.0.0**
+- Türen und Gatter können jetzt ebenfalls automatisch öffnen – auch für Spieler zu Fuß.
+- Züge öffnen Tore und Schranken durch einen größeren Auslöseradius und eine erweiterte Vorausschau.
+- Die Automatik ist zu Beginn für alle Objekte ausgeschaltet.
+- Geschwindigkeitsmessung anhand der tatsächlichen Bewegung – zuverlässiger insbesondere bei Zügen.
+
+**Version 1.0.0.0**
+- Erste Version.
 
 ---
 
-## 🇬🇧 English
+# 🇬🇧 English
 
-### About
+## Premium Automatic Gates
 
-Premium Automatic Gates adds intelligent automatic opening and closing functionality to gates, barriers, field gates, doors and gates from placeable fence systems in Farming Simulator 25.
+Gates, barriers, field gates and doors open automatically when a vehicle, train or player on foot approaches. They close again after an adjustable hold-open time.
 
-Vehicles, trains and players on foot can trigger configured objects automatically when approaching them.
+By default, the automatic system is **disabled for all objects**. You decide which gates and doors should open automatically.
 
-**You decide which objects should be automated.**
+**Controls:**
+- **Left Alt + T:** Look at a gate, barrier or door and toggle automatic operation for that object.
+- **Left Alt + O:** Cycle through the hold-open times (5 seconds to 5 minutes).
+- **Left Alt + L:** Show or hide the status display.
 
-By default, automatic operation is disabled for every object. Simply look at an object and activate its automatic function individually.
+**Feedback:** Sound signal, notification and a flashing label above the object. Objects with automatic operation enabled also receive a small green „Auto“ marker.
 
-### Features
+All settings are saved immediately and remain active until you change them.
 
-- Automatic opening of gates, barriers and barriers at railway crossings.
-- Automatic opening of doors and field gates.
-- Support for gates from placeable fence systems.
-- Vehicles and trains are detected automatically.
-- Players on foot can also trigger doors and gates.
-- Adjustable hold-open time from 5 seconds to 5 minutes.
-- Configurable automatic operation for each individual object.
-- Visual status indicators with green Auto markers.
-- Sound signals and notifications provide feedback.
-- Optional status display.
-- Settings are saved automatically.
-- Multiplayer and dedicated server support.
+**Console commands:**
+- `taOffenzeit` – Set the hold-open time in seconds
+- `taRadius` – Set the trigger radius for vehicles
+- `taRadiusFuss` – Set the trigger radius for players on foot
+- `taListe` – List detected gates and doors
+- `taZuruecksetzen` – Disable automatic operation for all objects
 
-### Controls
-
-| Key combination | Function |
-|---|---|
-| Left Alt + T | Enable / disable automation for the targeted object |
-| Left Alt + O | Change hold-open time |
-| Left Alt + L | Show / hide status display |
-
-To activate automation, look directly at the desired gate, barrier or door and press Left Alt + T.
-
-### Installation
-
-1. Download `FS25_Premium_automatic_Gates.zip`.
-2. Copy the ZIP file into your Farming Simulator 25 `mods` folder.
-3. Start the game.
-4. Activate the mod in your savegame.
-
-### Settings
-
-Settings are saved automatically and remain active until changed.
-
-Configuration file:
-
-`modSettings/FS25_Premium_automatic_Gates/einstellungen.xml`
-
-### Console Commands
-
-| Command | Description |
-|---|---|
-| `taOffenzeit <seconds>` | Set hold-open time |
-| `taRadius <meters>` | Set vehicle detection radius |
-| `taRadiusFuss <meters>` | Set pedestrian detection radius |
-| `taListe` | Display registered objects |
-| `taZuruecksetzen` | Reset automation settings |
-
-### Multiplayer
+**Settings:** `modSettings/FS25_Premium_automatic_Gates/einstellungen.xml`
 
 Multiplayer and dedicated servers are supported.
 
+**Optional:** When used together with the „Farm Access – Tablet“ mod (FS25_Hofzugang), you can decide which farms are allowed to open the gates of your buildings. This additional mod is optional – Premium Automatic Gates works perfectly on its own.
+
+### Changelog
+
+**Version 1.3.0.0**
+- Compatibility with the new „Farm Access – Tablet“ mod (FS25_Hofzugang).
+- Building gates now only open for the owning farm and farms that have the „Doors & Gates“ permission.
+- Without the additional mod, the existing behaviour remains unchanged.
+
+**Version 1.2.2.0**
+- Gates from placeable fence packs, such as metal and pasture fence packs, are now detected and can also be automated.
+
+**Version 1.2.1.0**
+- Renamed to `FS25_Premium_automatic_Gates`.
+- Settings from the previous `FS25_TorAutomatik` mod are carried over.
+
+**Version 1.2.0.0**
+- The status display can now be shown or hidden using Left Alt + L.
+- The setting is saved.
+
+**Version 1.1.0.0**
+- Doors and field gates can now also open automatically, including for players on foot.
+- Trains can open gates and barriers thanks to a larger trigger radius and extended look-ahead.
+- Automatic operation is disabled for all objects by default.
+- Speed is measured based on actual movement, making detection more reliable, especially for trains.
+
+**Version 1.0.0.0**
+- First release.
+
 ---
 
-## 🇩🇪 Deutsch
+# 🇫🇷 Français
 
-### Über den Mod
+## Premium Automatic Gates
 
-Premium Automatic Gates erweitert den Landwirtschafts-Simulator 25 um eine intelligente Torautomatik.
+Les portails, barrières, barrières de champ et portes s'ouvrent automatiquement lorsqu'un véhicule, un train ou un joueur à pied s'approche. Ils se referment ensuite après une durée d'ouverture réglable.
 
-Tore, Schranken, Gatter, Türen und Tore aus platzierbaren Zaunsystemen können automatisch öffnen, sobald sich ein Fahrzeug, ein Zug oder ein Spieler zu Fuß nähert.
+Par défaut, l'automatisme est **désactivé pour tous les objets**. Tu choisis toi-même quels portails et quelles portes doivent s'ouvrir automatiquement.
 
-**Du entscheidest selbst, welche Objekte automatisiert werden sollen.**
-
-Standardmäßig ist die Automatik für alle Objekte ausgeschaltet. Die gewünschten Tore und Türen können einzeln aktiviert werden.
-
-### Funktionen
-
-- Automatisches Öffnen von Toren und Schranken.
-- Automatisches Öffnen von Türen und Weidegattern.
-- Unterstützung für Tore aus platzierbaren Zaunsystemen.
-- Erkennung von Fahrzeugen und Zügen.
-- Spieler zu Fuß können ebenfalls Tore und Türen auslösen.
-- Einstellbare Offenhaltezeit von 5 Sekunden bis 5 Minuten.
-- Individuelle Aktivierung für jedes einzelne Objekt.
-- Grüne Auto-Markierungen für aktivierte Objekte.
-- Akustische Signale und Benachrichtigungen.
-- Statusanzeige ein- und ausblendbar.
-- Alle Einstellungen werden automatisch gespeichert.
-- Unterstützung für Multiplayer und Dedicated Server.
-
-### Bedienung
-
-| Tastenkombination | Funktion |
-|---|---|
-| Linke Alt + T | Automatik für das anvisierte Objekt ein-/ausschalten |
-| Linke Alt + O | Offenhaltezeit ändern |
-| Linke Alt + L | Statusanzeige ein-/ausblenden |
-
-Zur Aktivierung einfach das gewünschte Tor, die Schranke oder Tür direkt anschauen und Linke Alt + T drücken.
-
-### Installation
-
-1. `FS25_Premium_automatic_Gates.zip` herunterladen.
-2. Die ZIP-Datei in den Mods-Ordner des Landwirtschafts-Simulator 
+**Commandes :**
+- **Alt gauche + T :** Regarder un portail, une barrière ou une porte et activer ou désactiver son automatisme.
+- **Alt gauche + O :** Faire défiler les durées d'ouverture (de 5 secondes à 5 minutes).
+-
